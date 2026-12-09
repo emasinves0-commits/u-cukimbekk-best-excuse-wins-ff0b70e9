@@ -8,7 +8,7 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "I asked for a one-day extension, and my boss granted it by making me the person who approves extensions, starting with mine.";
+  "I asked for an extension and was voted the new deadline enforcer, 12 to 1, and I was the 1.";
 
 // The gate accepts 1..140 UTF-8 characters; refuse anything outside it
 // so a bad edit fails loudly here instead of silently at grading.
