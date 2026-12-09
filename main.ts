@@ -8,7 +8,7 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "My out-of-office reply was so convincing that I believed it too.";
+  "I called a vote to move the deadline, lost 14 to 1, and somehow the 1 was me.";
 
 // The gate accepts 1..140 UTF-8 characters; refuse anything outside it
 // so a bad edit fails loudly here instead of silently at grading.
